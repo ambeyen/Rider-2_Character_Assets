@@ -11,9 +11,9 @@ Arcade racing / extreme sports game bergaya *Sonic Riders*, dikembangkan menggun
 
 ## Pembagian Tugas
 
-- **Environment**: pembuatan aset track modular (jalur lurus, boost strip, jump ramp, tikungan 45°/90° dan banked), props lingkungan, serta integrasi aset ke scene Unity.
-- **Character**: memperbaiki animasi dari character, meliputi penyesuaian rig, perbaikan pergerakan, dan penyempurnaan transisi animasi agar sesuai kebutuhan gameplay.
-
+- **Environment**: pembuatan aset track modular (jalur lurus, tikungan, dan Menanjak), props lingkungan, serta integrasi aset ke scene Unity.
+- ****Character**: memperbaiki animasi dari character, meliputi penyesuaian rig, perbaikan pergerakan, dan penyempurnaan transisi animasi agar sesuai kebutuhan gameplay.
+**
 ## Tools
 
 - Unity (Universal Render Pipeline)
